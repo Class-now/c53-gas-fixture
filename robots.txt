@@ -1,0 +1,6 @@
+# テスト雑貨店（架空）の robots.txt（見本用）
+User-agent: *
+Disallow: /cart/
+Disallow: /mypage/
+Disallow: /search?
+Allow: /items/
